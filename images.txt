@@ -1,1 +1,1 @@
-mysql:8.4.11
+cloudcanal-registry.cn-shanghai.cr.aliyuncs.com/clougence/cgdm-alone:latest
