@@ -1,1 +1,2 @@
-bladepipe/cgdm-alone:latest
+cloudcanal-registry.cn-shanghai.cr.aliyuncs.com/clougence/cgdm-alone:4.9.1
+bladepipe/cgdm-alone:4.9.1
