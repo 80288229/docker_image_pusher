@@ -1,1 +1,1 @@
-cloudcanal-registry.cn-shanghai.cr.aliyuncs.com/clougence/cgdm-alone:latest
+bladepipe/cgdm-alone:latest
